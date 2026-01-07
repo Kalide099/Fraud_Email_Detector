@@ -1,0 +1,13 @@
+# Editor directories
+.idea/
+.vscode/
+
+# Python caches and virtual environments
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+
+# OS files
+.DS_Store
+Thumbs.db

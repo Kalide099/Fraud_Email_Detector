@@ -1,0 +1,7 @@
+{
+  "fraud_label": "Fraud",
+  "labels": [
+    "Fraud",
+    "Legit"
+  ]
+}

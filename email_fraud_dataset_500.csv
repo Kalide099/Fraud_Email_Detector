@@ -1,0 +1,501 @@
+Email_ID,Subject,Email_Body,Label
+1,Holiday Announcement,You are invited to the performance review session.,Legit
+2,Claim Your Reward,Unusual login attempt detected. Was this you?,Fraud
+3,Congratulations! You won,Your account has been compromised. Verify now.,Fraud
+4,Performance Review Schedule,Reminder: Team meeting scheduled for 10 AM tomorrow.,Legit
+5,Security Alert,Claim your reward now: http://fakeoffer.com,Fraud
+6,Training Session Invite,Reminder: Team meeting scheduled for 10 AM tomorrow.,Legit
+7,Unlock Your Account,Download the attachment to unlock your account.,Fraud
+8,Weekly Report Reminder,Kindly review the weekly report before submission.,Legit
+9,Security Alert,Download the attachment to unlock your account.,Fraud
+10,Monthly Invoice Attached,Please find the attached invoice for your review.,Legit
+11,Client Feedback Summary,Training session will start at 3 PM in the main hall.,Legit
+12,Urgent: Verify Now,Download the attachment to unlock your account.,Fraud
+13,Unlock Your Account,Click here to claim your prize: http://scam.com,Fraud
+14,Weekly Report Reminder,Training session will start at 3 PM in the main hall.,Legit
+15,Weekly Report Reminder,Project deadline has been moved to next week.,Legit
+16,Lunch Plan?,Training session will start at 3 PM in the main hall.,Legit
+17,Training Session Invite,Kindly review the weekly report before submission.,Legit
+18,Unlock Your Account,Your account has been compromised. Verify now.,Fraud
+19,Performance Review Schedule,Project deadline has been moved to next week.,Legit
+20,Holiday Announcement,Kindly review the weekly report before submission.,Legit
+21,Lunch Plan?,Please find the attached invoice for your review.,Legit
+22,Project Deadline Update,You are invited to the performance review session.,Legit
+23,Unlock Your Account,Your account has been compromised. Verify now.,Fraud
+24,Performance Review Schedule,Kindly review the weekly report before submission.,Legit
+25,Project Deadline Update,Kindly review the weekly report before submission.,Legit
+26,Unlock Your Account,Unusual login attempt detected. Was this you?,Fraud
+27,Update Your Account,Update your billing information to avoid suspension.,Fraud
+28,Update Your Account,Click here to claim your prize: http://scam.com,Fraud
+29,Monthly Invoice Attached,Please find the attached invoice for your review.,Legit
+30,Project Deadline Update,Please find the attached invoice for your review.,Legit
+31,Urgent: Verify Now,Claim your reward now: http://fakeoffer.com,Fraud
+32,Project Deadline Update,Please find the attached invoice for your review.,Legit
+33,Training Session Invite,Let’s catch up for lunch at 1 PM this Friday.,Legit
+34,Unlock Your Account,Unusual login attempt detected. Was this you?,Fraud
+35,Holiday Announcement,Kindly review the weekly report before submission.,Legit
+36,Weekly Report Reminder,You are invited to the performance review session.,Legit
+37,Client Feedback Summary,Project deadline has been moved to next week.,Legit
+38,Performance Review Schedule,Please find the attached invoice for your review.,Legit
+39,Password Expiry Notice,Update your billing information to avoid suspension.,Fraud
+40,Team Meeting Tomorrow,Training session will start at 3 PM in the main hall.,Legit
+41,Security Alert,Your account has been compromised. Verify now.,Fraud
+42,Congratulations! You won,Reset your password immediately via this link.,Fraud
+43,Important Payment Notice,Click here to claim your prize: http://scam.com,Fraud
+44,Unlock Your Account,Your account has been compromised. Verify now.,Fraud
+45,Team Meeting Tomorrow,Training session will start at 3 PM in the main hall.,Legit
+46,Claim Your Reward,Claim your reward now: http://fakeoffer.com,Fraud
+47,Holiday Announcement,Let’s catch up for lunch at 1 PM this Friday.,Legit
+48,Password Expiry Notice,Update your billing information to avoid suspension.,Fraud
+49,Win a Free iPhone,Click here to claim your prize: http://scam.com,Fraud
+50,Training Session Invite,Kindly review the weekly report before submission.,Legit
+51,Claim Your Reward,Reset your password immediately via this link.,Fraud
+52,Training Session Invite,Project deadline has been moved to next week.,Legit
+53,Performance Review Schedule,Project deadline has been moved to next week.,Legit
+54,Performance Review Schedule,Project deadline has been moved to next week.,Legit
+55,Unlock Your Account,Click here to claim your prize: http://scam.com,Fraud
+56,Holiday Announcement,Please find the attached invoice for your review.,Legit
+57,Weekly Report Reminder,Kindly review the weekly report before submission.,Legit
+58,Urgent: Verify Now,Your account has been compromised. Verify now.,Fraud
+59,Congratulations! You won,Reset your password immediately via this link.,Fraud
+60,Lunch Plan?,Let’s catch up for lunch at 1 PM this Friday.,Legit
+61,Client Feedback Summary,Please find the attached invoice for your review.,Legit
+62,Team Meeting Tomorrow,Kindly review the weekly report before submission.,Legit
+63,Congratulations! You won,Reset your password immediately via this link.,Fraud
+64,Claim Your Reward,Download the attachment to unlock your account.,Fraud
+65,Security Alert,Your account has been compromised. Verify now.,Fraud
+66,Training Session Invite,Kindly review the weekly report before submission.,Legit
+67,Weekly Report Reminder,Please find the attached invoice for your review.,Legit
+68,Monthly Invoice Attached,Kindly review the weekly report before submission.,Legit
+69,Performance Review Schedule,Kindly review the weekly report before submission.,Legit
+70,Important Payment Notice,Download the attachment to unlock your account.,Fraud
+71,Holiday Announcement,Reminder: Team meeting scheduled for 10 AM tomorrow.,Legit
+72,Lunch Plan?,Training session will start at 3 PM in the main hall.,Legit
+73,Lunch Plan?,Kindly review the weekly report before submission.,Legit
+74,Win a Free iPhone,Download the attachment to unlock your account.,Fraud
+75,Claim Your Reward,Claim your reward now: http://fakeoffer.com,Fraud
+76,Congratulations! You won,Download the attachment to unlock your account.,Fraud
+77,Team Meeting Tomorrow,Let’s catch up for lunch at 1 PM this Friday.,Legit
+78,Urgent: Verify Now,Unusual login attempt detected. Was this you?,Fraud
+79,Password Expiry Notice,Click here to claim your prize: http://scam.com,Fraud
+80,Lunch Plan?,Please find the attached invoice for your review.,Legit
+81,Team Meeting Tomorrow,Project deadline has been moved to next week.,Legit
+82,Monthly Invoice Attached,Training session will start at 3 PM in the main hall.,Legit
+83,Update Your Account,Your account has been compromised. Verify now.,Fraud
+84,Project Deadline Update,Reminder: Team meeting scheduled for 10 AM tomorrow.,Legit
+85,Performance Review Schedule,Training session will start at 3 PM in the main hall.,Legit
+86,Congratulations! You won,Reset your password immediately via this link.,Fraud
+87,Performance Review Schedule,You are invited to the performance review session.,Legit
+88,Client Feedback Summary,Reminder: Team meeting scheduled for 10 AM tomorrow.,Legit
+89,Important Payment Notice,Unusual login attempt detected. Was this you?,Fraud
+90,Security Alert,Claim your reward now: http://fakeoffer.com,Fraud
+91,Weekly Report Reminder,Reminder: Team meeting scheduled for 10 AM tomorrow.,Legit
+92,Password Expiry Notice,Reset your password immediately via this link.,Fraud
+93,Update Your Account,Update your billing information to avoid suspension.,Fraud
+94,Lunch Plan?,You are invited to the performance review session.,Legit
+95,Weekly Report Reminder,Please find the attached invoice for your review.,Legit
+96,Urgent: Verify Now,Reset your password immediately via this link.,Fraud
+97,Holiday Announcement,You are invited to the performance review session.,Legit
+98,Monthly Invoice Attached,Please find the attached invoice for your review.,Legit
+99,Team Meeting Tomorrow,Let’s catch up for lunch at 1 PM this Friday.,Legit
+100,Urgent: Verify Now,Claim your reward now: http://fakeoffer.com,Fraud
+101,Monthly Invoice Attached,Reminder: Team meeting scheduled for 10 AM tomorrow.,Legit
+102,Win a Free iPhone,Update your billing information to avoid suspension.,Fraud
+103,Performance Review Schedule,Reminder: Team meeting scheduled for 10 AM tomorrow.,Legit
+104,Monthly Invoice Attached,Kindly review the weekly report before submission.,Legit
+105,Update Your Account,Claim your reward now: http://fakeoffer.com,Fraud
+106,Training Session Invite,Reminder: Team meeting scheduled for 10 AM tomorrow.,Legit
+107,Monthly Invoice Attached,Let’s catch up for lunch at 1 PM this Friday.,Legit
+108,Urgent: Verify Now,Claim your reward now: http://fakeoffer.com,Fraud
+109,Weekly Report Reminder,Please find the attached invoice for your review.,Legit
+110,Update Your Account,Claim your reward now: http://fakeoffer.com,Fraud
+111,Monthly Invoice Attached,Training session will start at 3 PM in the main hall.,Legit
+112,Holiday Announcement,Project deadline has been moved to next week.,Legit
+113,Lunch Plan?,Let’s catch up for lunch at 1 PM this Friday.,Legit
+114,Security Alert,Click here to claim your prize: http://scam.com,Fraud
+115,Security Alert,Update your billing information to avoid suspension.,Fraud
+116,Training Session Invite,Please find the attached invoice for your review.,Legit
+117,Security Alert,Your account has been compromised. Verify now.,Fraud
+118,Urgent: Verify Now,Reset your password immediately via this link.,Fraud
+119,Password Expiry Notice,Click here to claim your prize: http://scam.com,Fraud
+120,Win a Free iPhone,Click here to claim your prize: http://scam.com,Fraud
+121,Unlock Your Account,Click here to claim your prize: http://scam.com,Fraud
+122,Security Alert,Unusual login attempt detected. Was this you?,Fraud
+123,Holiday Announcement,You are invited to the performance review session.,Legit
+124,Team Meeting Tomorrow,Let’s catch up for lunch at 1 PM this Friday.,Legit
+125,Congratulations! You won,Reset your password immediately via this link.,Fraud
+126,Congratulations! You won,Update your billing information to avoid suspension.,Fraud
+127,Performance Review Schedule,Please find the attached invoice for your review.,Legit
+128,Urgent: Verify Now,Download the attachment to unlock your account.,Fraud
+129,Client Feedback Summary,Please find the attached invoice for your review.,Legit
+130,Urgent: Verify Now,Claim your reward now: http://fakeoffer.com,Fraud
+131,Monthly Invoice Attached,Training session will start at 3 PM in the main hall.,Legit
+132,Client Feedback Summary,You are invited to the performance review session.,Legit
+133,Update Your Account,Your account has been compromised. Verify now.,Fraud
+134,Congratulations! You won,Claim your reward now: http://fakeoffer.com,Fraud
+135,Claim Your Reward,Click here to claim your prize: http://scam.com,Fraud
+136,Unlock Your Account,Claim your reward now: http://fakeoffer.com,Fraud
+137,Security Alert,Click here to claim your prize: http://scam.com,Fraud
+138,Important Payment Notice,Claim your reward now: http://fakeoffer.com,Fraud
+139,Client Feedback Summary,Kindly review the weekly report before submission.,Legit
+140,Training Session Invite,Reminder: Team meeting scheduled for 10 AM tomorrow.,Legit
+141,Update Your Account,Update your billing information to avoid suspension.,Fraud
+142,Unlock Your Account,Claim your reward now: http://fakeoffer.com,Fraud
+143,Weekly Report Reminder,You are invited to the performance review session.,Legit
+144,Weekly Report Reminder,Training session will start at 3 PM in the main hall.,Legit
+145,Urgent: Verify Now,Download the attachment to unlock your account.,Fraud
+146,Congratulations! You won,Claim your reward now: http://fakeoffer.com,Fraud
+147,Lunch Plan?,Training session will start at 3 PM in the main hall.,Legit
+148,Win a Free iPhone,Click here to claim your prize: http://scam.com,Fraud
+149,Win a Free iPhone,Update your billing information to avoid suspension.,Fraud
+150,Lunch Plan?,Let’s catch up for lunch at 1 PM this Friday.,Legit
+151,Important Payment Notice,Unusual login attempt detected. Was this you?,Fraud
+152,Team Meeting Tomorrow,Training session will start at 3 PM in the main hall.,Legit
+153,Important Payment Notice,Claim your reward now: http://fakeoffer.com,Fraud
+154,Important Payment Notice,Claim your reward now: http://fakeoffer.com,Fraud
+155,Weekly Report Reminder,Let’s catch up for lunch at 1 PM this Friday.,Legit
+156,Unlock Your Account,Unusual login attempt detected. Was this you?,Fraud
+157,Team Meeting Tomorrow,Project deadline has been moved to next week.,Legit
+158,Performance Review Schedule,You are invited to the performance review session.,Legit
+159,Team Meeting Tomorrow,Project deadline has been moved to next week.,Legit
+160,Team Meeting Tomorrow,Please find the attached invoice for your review.,Legit
+161,Important Payment Notice,Reset your password immediately via this link.,Fraud
+162,Weekly Report Reminder,Let’s catch up for lunch at 1 PM this Friday.,Legit
+163,Urgent: Verify Now,Update your billing information to avoid suspension.,Fraud
+164,Update Your Account,Unusual login attempt detected. Was this you?,Fraud
+165,Monthly Invoice Attached,Let’s catch up for lunch at 1 PM this Friday.,Legit
+166,Performance Review Schedule,Reminder: Team meeting scheduled for 10 AM tomorrow.,Legit
+167,Important Payment Notice,Unusual login attempt detected. Was this you?,Fraud
+168,Win a Free iPhone,Click here to claim your prize: http://scam.com,Fraud
+169,Update Your Account,Download the attachment to unlock your account.,Fraud
+170,Important Payment Notice,Download the attachment to unlock your account.,Fraud
+171,Client Feedback Summary,Let’s catch up for lunch at 1 PM this Friday.,Legit
+172,Security Alert,Update your billing information to avoid suspension.,Fraud
+173,Password Expiry Notice,Your account has been compromised. Verify now.,Fraud
+174,Lunch Plan?,Kindly review the weekly report before submission.,Legit
+175,Project Deadline Update,Reminder: Team meeting scheduled for 10 AM tomorrow.,Legit
+176,Lunch Plan?,Please find the attached invoice for your review.,Legit
+177,Holiday Announcement,Training session will start at 3 PM in the main hall.,Legit
+178,Urgent: Verify Now,Unusual login attempt detected. Was this you?,Fraud
+179,Important Payment Notice,Click here to claim your prize: http://scam.com,Fraud
+180,Urgent: Verify Now,Click here to claim your prize: http://scam.com,Fraud
+181,Important Payment Notice,Click here to claim your prize: http://scam.com,Fraud
+182,Monthly Invoice Attached,Let’s catch up for lunch at 1 PM this Friday.,Legit
+183,Lunch Plan?,Please find the attached invoice for your review.,Legit
+184,Claim Your Reward,Update your billing information to avoid suspension.,Fraud
+185,Congratulations! You won,Update your billing information to avoid suspension.,Fraud
+186,Congratulations! You won,Update your billing information to avoid suspension.,Fraud
+187,Lunch Plan?,Please find the attached invoice for your review.,Legit
+188,Project Deadline Update,Kindly review the weekly report before submission.,Legit
+189,Monthly Invoice Attached,You are invited to the performance review session.,Legit
+190,Important Payment Notice,Update your billing information to avoid suspension.,Fraud
+191,Training Session Invite,Training session will start at 3 PM in the main hall.,Legit
+192,Project Deadline Update,Training session will start at 3 PM in the main hall.,Legit
+193,Project Deadline Update,Training session will start at 3 PM in the main hall.,Legit
+194,Congratulations! You won,Click here to claim your prize: http://scam.com,Fraud
+195,Lunch Plan?,Let’s catch up for lunch at 1 PM this Friday.,Legit
+196,Update Your Account,Your account has been compromised. Verify now.,Fraud
+197,Win a Free iPhone,Reset your password immediately via this link.,Fraud
+198,Security Alert,Update your billing information to avoid suspension.,Fraud
+199,Training Session Invite,Training session will start at 3 PM in the main hall.,Legit
+200,Unlock Your Account,Update your billing information to avoid suspension.,Fraud
+201,Project Deadline Update,You are invited to the performance review session.,Legit
+202,Training Session Invite,Training session will start at 3 PM in the main hall.,Legit
+203,Monthly Invoice Attached,Kindly review the weekly report before submission.,Legit
+204,Important Payment Notice,Click here to claim your prize: http://scam.com,Fraud
+205,Client Feedback Summary,Project deadline has been moved to next week.,Legit
+206,Training Session Invite,Kindly review the weekly report before submission.,Legit
+207,Update Your Account,Download the attachment to unlock your account.,Fraud
+208,Congratulations! You won,Download the attachment to unlock your account.,Fraud
+209,Monthly Invoice Attached,Let’s catch up for lunch at 1 PM this Friday.,Legit
+210,Training Session Invite,Please find the attached invoice for your review.,Legit
+211,Password Expiry Notice,Claim your reward now: http://fakeoffer.com,Fraud
+212,Project Deadline Update,Let’s catch up for lunch at 1 PM this Friday.,Legit
+213,Important Payment Notice,Click here to claim your prize: http://scam.com,Fraud
+214,Project Deadline Update,You are invited to the performance review session.,Legit
+215,Weekly Report Reminder,Project deadline has been moved to next week.,Legit
+216,Urgent: Verify Now,Reset your password immediately via this link.,Fraud
+217,Holiday Announcement,Let’s catch up for lunch at 1 PM this Friday.,Legit
+218,Weekly Report Reminder,Please find the attached invoice for your review.,Legit
+219,Performance Review Schedule,Project deadline has been moved to next week.,Legit
+220,Monthly Invoice Attached,Reminder: Team meeting scheduled for 10 AM tomorrow.,Legit
+221,Win a Free iPhone,Claim your reward now: http://fakeoffer.com,Fraud
+222,Congratulations! You won,Claim your reward now: http://fakeoffer.com,Fraud
+223,Performance Review Schedule,Let’s catch up for lunch at 1 PM this Friday.,Legit
+224,Win a Free iPhone,Update your billing information to avoid suspension.,Fraud
+225,Unlock Your Account,Click here to claim your prize: http://scam.com,Fraud
+226,Weekly Report Reminder,Project deadline has been moved to next week.,Legit
+227,Urgent: Verify Now,Click here to claim your prize: http://scam.com,Fraud
+228,Lunch Plan?,Project deadline has been moved to next week.,Legit
+229,Important Payment Notice,Download the attachment to unlock your account.,Fraud
+230,Performance Review Schedule,Project deadline has been moved to next week.,Legit
+231,Win a Free iPhone,Unusual login attempt detected. Was this you?,Fraud
+232,Performance Review Schedule,Please find the attached invoice for your review.,Legit
+233,Important Payment Notice,Click here to claim your prize: http://scam.com,Fraud
+234,Security Alert,Your account has been compromised. Verify now.,Fraud
+235,Training Session Invite,Kindly review the weekly report before submission.,Legit
+236,Urgent: Verify Now,Unusual login attempt detected. Was this you?,Fraud
+237,Congratulations! You won,Click here to claim your prize: http://scam.com,Fraud
+238,Win a Free iPhone,Click here to claim your prize: http://scam.com,Fraud
+239,Security Alert,Update your billing information to avoid suspension.,Fraud
+240,Password Expiry Notice,Download the attachment to unlock your account.,Fraud
+241,Monthly Invoice Attached,Please find the attached invoice for your review.,Legit
+242,Lunch Plan?,Reminder: Team meeting scheduled for 10 AM tomorrow.,Legit
+243,Team Meeting Tomorrow,Kindly review the weekly report before submission.,Legit
+244,Urgent: Verify Now,Reset your password immediately via this link.,Fraud
+245,Lunch Plan?,Kindly review the weekly report before submission.,Legit
+246,Claim Your Reward,Reset your password immediately via this link.,Fraud
+247,Important Payment Notice,Download the attachment to unlock your account.,Fraud
+248,Update Your Account,Unusual login attempt detected. Was this you?,Fraud
+249,Client Feedback Summary,Training session will start at 3 PM in the main hall.,Legit
+250,Lunch Plan?,Kindly review the weekly report before submission.,Legit
+251,Security Alert,Click here to claim your prize: http://scam.com,Fraud
+252,Claim Your Reward,Reset your password immediately via this link.,Fraud
+253,Important Payment Notice,Your account has been compromised. Verify now.,Fraud
+254,Performance Review Schedule,Project deadline has been moved to next week.,Legit
+255,Password Expiry Notice,Reset your password immediately via this link.,Fraud
+256,Performance Review Schedule,Please find the attached invoice for your review.,Legit
+257,Project Deadline Update,Reminder: Team meeting scheduled for 10 AM tomorrow.,Legit
+258,Client Feedback Summary,Reminder: Team meeting scheduled for 10 AM tomorrow.,Legit
+259,Performance Review Schedule,Please find the attached invoice for your review.,Legit
+260,Password Expiry Notice,Unusual login attempt detected. Was this you?,Fraud
+261,Client Feedback Summary,Please find the attached invoice for your review.,Legit
+262,Important Payment Notice,Claim your reward now: http://fakeoffer.com,Fraud
+263,Claim Your Reward,Unusual login attempt detected. Was this you?,Fraud
+264,Team Meeting Tomorrow,Let’s catch up for lunch at 1 PM this Friday.,Legit
+265,Team Meeting Tomorrow,Let’s catch up for lunch at 1 PM this Friday.,Legit
+266,Password Expiry Notice,Your account has been compromised. Verify now.,Fraud
+267,Password Expiry Notice,Your account has been compromised. Verify now.,Fraud
+268,Training Session Invite,Reminder: Team meeting scheduled for 10 AM tomorrow.,Legit
+269,Claim Your Reward,Reset your password immediately via this link.,Fraud
+270,Congratulations! You won,Unusual login attempt detected. Was this you?,Fraud
+271,Lunch Plan?,Kindly review the weekly report before submission.,Legit
+272,Performance Review Schedule,Reminder: Team meeting scheduled for 10 AM tomorrow.,Legit
+273,Lunch Plan?,Project deadline has been moved to next week.,Legit
+274,Performance Review Schedule,Training session will start at 3 PM in the main hall.,Legit
+275,Security Alert,Reset your password immediately via this link.,Fraud
+276,Monthly Invoice Attached,Training session will start at 3 PM in the main hall.,Legit
+277,Performance Review Schedule,Reminder: Team meeting scheduled for 10 AM tomorrow.,Legit
+278,Password Expiry Notice,Update your billing information to avoid suspension.,Fraud
+279,Weekly Report Reminder,Kindly review the weekly report before submission.,Legit
+280,Monthly Invoice Attached,Kindly review the weekly report before submission.,Legit
+281,Weekly Report Reminder,Please find the attached invoice for your review.,Legit
+282,Password Expiry Notice,Update your billing information to avoid suspension.,Fraud
+283,Holiday Announcement,Training session will start at 3 PM in the main hall.,Legit
+284,Team Meeting Tomorrow,Kindly review the weekly report before submission.,Legit
+285,Client Feedback Summary,Please find the attached invoice for your review.,Legit
+286,Security Alert,Reset your password immediately via this link.,Fraud
+287,Training Session Invite,Let’s catch up for lunch at 1 PM this Friday.,Legit
+288,Performance Review Schedule,Kindly review the weekly report before submission.,Legit
+289,Password Expiry Notice,Claim your reward now: http://fakeoffer.com,Fraud
+290,Performance Review Schedule,Reminder: Team meeting scheduled for 10 AM tomorrow.,Legit
+291,Team Meeting Tomorrow,You are invited to the performance review session.,Legit
+292,Win a Free iPhone,Your account has been compromised. Verify now.,Fraud
+293,Update Your Account,Click here to claim your prize: http://scam.com,Fraud
+294,Important Payment Notice,Download the attachment to unlock your account.,Fraud
+295,Important Payment Notice,Reset your password immediately via this link.,Fraud
+296,Weekly Report Reminder,Training session will start at 3 PM in the main hall.,Legit
+297,Urgent: Verify Now,Claim your reward now: http://fakeoffer.com,Fraud
+298,Important Payment Notice,Click here to claim your prize: http://scam.com,Fraud
+299,Security Alert,Download the attachment to unlock your account.,Fraud
+300,Project Deadline Update,Reminder: Team meeting scheduled for 10 AM tomorrow.,Legit
+301,Congratulations! You won,Your account has been compromised. Verify now.,Fraud
+302,Claim Your Reward,Download the attachment to unlock your account.,Fraud
+303,Update Your Account,Claim your reward now: http://fakeoffer.com,Fraud
+304,Lunch Plan?,You are invited to the performance review session.,Legit
+305,Performance Review Schedule,Let’s catch up for lunch at 1 PM this Friday.,Legit
+306,Urgent: Verify Now,Click here to claim your prize: http://scam.com,Fraud
+307,Security Alert,Update your billing information to avoid suspension.,Fraud
+308,Security Alert,Click here to claim your prize: http://scam.com,Fraud
+309,Monthly Invoice Attached,Training session will start at 3 PM in the main hall.,Legit
+310,Unlock Your Account,Your account has been compromised. Verify now.,Fraud
+311,Weekly Report Reminder,Let’s catch up for lunch at 1 PM this Friday.,Legit
+312,Important Payment Notice,Download the attachment to unlock your account.,Fraud
+313,Training Session Invite,You are invited to the performance review session.,Legit
+314,Claim Your Reward,Update your billing information to avoid suspension.,Fraud
+315,Claim Your Reward,Click here to claim your prize: http://scam.com,Fraud
+316,Claim Your Reward,Your account has been compromised. Verify now.,Fraud
+317,Win a Free iPhone,Download the attachment to unlock your account.,Fraud
+318,Security Alert,Unusual login attempt detected. Was this you?,Fraud
+319,Lunch Plan?,Kindly review the weekly report before submission.,Legit
+320,Training Session Invite,Training session will start at 3 PM in the main hall.,Legit
+321,Win a Free iPhone,Click here to claim your prize: http://scam.com,Fraud
+322,Important Payment Notice,Click here to claim your prize: http://scam.com,Fraud
+323,Holiday Announcement,Let’s catch up for lunch at 1 PM this Friday.,Legit
+324,Weekly Report Reminder,You are invited to the performance review session.,Legit
+325,Client Feedback Summary,Kindly review the weekly report before submission.,Legit
+326,Weekly Report Reminder,Please find the attached invoice for your review.,Legit
+327,Team Meeting Tomorrow,Project deadline has been moved to next week.,Legit
+328,Urgent: Verify Now,Reset your password immediately via this link.,Fraud
+329,Security Alert,Your account has been compromised. Verify now.,Fraud
+330,Security Alert,Reset your password immediately via this link.,Fraud
+331,Performance Review Schedule,Kindly review the weekly report before submission.,Legit
+332,Project Deadline Update,Let’s catch up for lunch at 1 PM this Friday.,Legit
+333,Win a Free iPhone,Click here to claim your prize: http://scam.com,Fraud
+334,Password Expiry Notice,Update your billing information to avoid suspension.,Fraud
+335,Urgent: Verify Now,Download the attachment to unlock your account.,Fraud
+336,Weekly Report Reminder,Reminder: Team meeting scheduled for 10 AM tomorrow.,Legit
+337,Security Alert,Your account has been compromised. Verify now.,Fraud
+338,Security Alert,Claim your reward now: http://fakeoffer.com,Fraud
+339,Training Session Invite,You are invited to the performance review session.,Legit
+340,Weekly Report Reminder,Reminder: Team meeting scheduled for 10 AM tomorrow.,Legit
+341,Client Feedback Summary,Training session will start at 3 PM in the main hall.,Legit
+342,Password Expiry Notice,Reset your password immediately via this link.,Fraud
+343,Security Alert,Download the attachment to unlock your account.,Fraud
+344,Unlock Your Account,Your account has been compromised. Verify now.,Fraud
+345,Client Feedback Summary,You are invited to the performance review session.,Legit
+346,Training Session Invite,Kindly review the weekly report before submission.,Legit
+347,Congratulations! You won,Unusual login attempt detected. Was this you?,Fraud
+348,Team Meeting Tomorrow,Project deadline has been moved to next week.,Legit
+349,Win a Free iPhone,Update your billing information to avoid suspension.,Fraud
+350,Team Meeting Tomorrow,Please find the attached invoice for your review.,Legit
+351,Claim Your Reward,Update your billing information to avoid suspension.,Fraud
+352,Team Meeting Tomorrow,Training session will start at 3 PM in the main hall.,Legit
+353,Congratulations! You won,Claim your reward now: http://fakeoffer.com,Fraud
+354,Update Your Account,Claim your reward now: http://fakeoffer.com,Fraud
+355,Security Alert,Claim your reward now: http://fakeoffer.com,Fraud
+356,Unlock Your Account,Reset your password immediately via this link.,Fraud
+357,Performance Review Schedule,You are invited to the performance review session.,Legit
+358,Training Session Invite,You are invited to the performance review session.,Legit
+359,Update Your Account,Update your billing information to avoid suspension.,Fraud
+360,Important Payment Notice,Your account has been compromised. Verify now.,Fraud
+361,Win a Free iPhone,Download the attachment to unlock your account.,Fraud
+362,Urgent: Verify Now,Update your billing information to avoid suspension.,Fraud
+363,Team Meeting Tomorrow,Reminder: Team meeting scheduled for 10 AM tomorrow.,Legit
+364,Update Your Account,Download the attachment to unlock your account.,Fraud
+365,Unlock Your Account,Your account has been compromised. Verify now.,Fraud
+366,Client Feedback Summary,Let’s catch up for lunch at 1 PM this Friday.,Legit
+367,Monthly Invoice Attached,Training session will start at 3 PM in the main hall.,Legit
+368,Team Meeting Tomorrow,You are invited to the performance review session.,Legit
+369,Update Your Account,Download the attachment to unlock your account.,Fraud
+370,Performance Review Schedule,You are invited to the performance review session.,Legit
+371,Security Alert,Your account has been compromised. Verify now.,Fraud
+372,Congratulations! You won,Click here to claim your prize: http://scam.com,Fraud
+373,Password Expiry Notice,Reset your password immediately via this link.,Fraud
+374,Team Meeting Tomorrow,Reminder: Team meeting scheduled for 10 AM tomorrow.,Legit
+375,Claim Your Reward,Unusual login attempt detected. Was this you?,Fraud
+376,Security Alert,Click here to claim your prize: http://scam.com,Fraud
+377,Holiday Announcement,Let’s catch up for lunch at 1 PM this Friday.,Legit
+378,Congratulations! You won,Your account has been compromised. Verify now.,Fraud
+379,Holiday Announcement,Please find the attached invoice for your review.,Legit
+380,Project Deadline Update,Training session will start at 3 PM in the main hall.,Legit
+381,Monthly Invoice Attached,Please find the attached invoice for your review.,Legit
+382,Client Feedback Summary,Kindly review the weekly report before submission.,Legit
+383,Congratulations! You won,Unusual login attempt detected. Was this you?,Fraud
+384,Important Payment Notice,Claim your reward now: http://fakeoffer.com,Fraud
+385,Security Alert,Update your billing information to avoid suspension.,Fraud
+386,Update Your Account,Update your billing information to avoid suspension.,Fraud
+387,Holiday Announcement,Please find the attached invoice for your review.,Legit
+388,Performance Review Schedule,Training session will start at 3 PM in the main hall.,Legit
+389,Password Expiry Notice,Your account has been compromised. Verify now.,Fraud
+390,Congratulations! You won,Your account has been compromised. Verify now.,Fraud
+391,Client Feedback Summary,Let’s catch up for lunch at 1 PM this Friday.,Legit
+392,Important Payment Notice,Claim your reward now: http://fakeoffer.com,Fraud
+393,Claim Your Reward,Download the attachment to unlock your account.,Fraud
+394,Unlock Your Account,Unusual login attempt detected. Was this you?,Fraud
+395,Claim Your Reward,Unusual login attempt detected. Was this you?,Fraud
+396,Project Deadline Update,Please find the attached invoice for your review.,Legit
+397,Important Payment Notice,Your account has been compromised. Verify now.,Fraud
+398,Monthly Invoice Attached,You are invited to the performance review session.,Legit
+399,Lunch Plan?,Training session will start at 3 PM in the main hall.,Legit
+400,Client Feedback Summary,You are invited to the performance review session.,Legit
+401,Unlock Your Account,Download the attachment to unlock your account.,Fraud
+402,Performance Review Schedule,Kindly review the weekly report before submission.,Legit
+403,Claim Your Reward,Download the attachment to unlock your account.,Fraud
+404,Congratulations! You won,Click here to claim your prize: http://scam.com,Fraud
+405,Important Payment Notice,Update your billing information to avoid suspension.,Fraud
+406,Training Session Invite,You are invited to the performance review session.,Legit
+407,Win a Free iPhone,Download the attachment to unlock your account.,Fraud
+408,Training Session Invite,Please find the attached invoice for your review.,Legit
+409,Urgent: Verify Now,Reset your password immediately via this link.,Fraud
+410,Password Expiry Notice,Your account has been compromised. Verify now.,Fraud
+411,Training Session Invite,Kindly review the weekly report before submission.,Legit
+412,Holiday Announcement,Reminder: Team meeting scheduled for 10 AM tomorrow.,Legit
+413,Training Session Invite,Training session will start at 3 PM in the main hall.,Legit
+414,Congratulations! You won,Reset your password immediately via this link.,Fraud
+415,Security Alert,Unusual login attempt detected. Was this you?,Fraud
+416,Congratulations! You won,Download the attachment to unlock your account.,Fraud
+417,Congratulations! You won,Update your billing information to avoid suspension.,Fraud
+418,Update Your Account,Your account has been compromised. Verify now.,Fraud
+419,Unlock Your Account,Reset your password immediately via this link.,Fraud
+420,Unlock Your Account,Update your billing information to avoid suspension.,Fraud
+421,Security Alert,Your account has been compromised. Verify now.,Fraud
+422,Claim Your Reward,Reset your password immediately via this link.,Fraud
+423,Important Payment Notice,Click here to claim your prize: http://scam.com,Fraud
+424,Claim Your Reward,Claim your reward now: http://fakeoffer.com,Fraud
+425,Urgent: Verify Now,Claim your reward now: http://fakeoffer.com,Fraud
+426,Project Deadline Update,Training session will start at 3 PM in the main hall.,Legit
+427,Unlock Your Account,Download the attachment to unlock your account.,Fraud
+428,Holiday Announcement,Please find the attached invoice for your review.,Legit
+429,Update Your Account,Update your billing information to avoid suspension.,Fraud
+430,Performance Review Schedule,Training session will start at 3 PM in the main hall.,Legit
+431,Congratulations! You won,Unusual login attempt detected. Was this you?,Fraud
+432,Client Feedback Summary,Kindly review the weekly report before submission.,Legit
+433,Important Payment Notice,Reset your password immediately via this link.,Fraud
+434,Lunch Plan?,Please find the attached invoice for your review.,Legit
+435,Security Alert,Your account has been compromised. Verify now.,Fraud
+436,Lunch Plan?,Let’s catch up for lunch at 1 PM this Friday.,Legit
+437,Password Expiry Notice,Click here to claim your prize: http://scam.com,Fraud
+438,Training Session Invite,Please find the attached invoice for your review.,Legit
+439,Monthly Invoice Attached,Kindly review the weekly report before submission.,Legit
+440,Holiday Announcement,Reminder: Team meeting scheduled for 10 AM tomorrow.,Legit
+441,Urgent: Verify Now,Your account has been compromised. Verify now.,Fraud
+442,Urgent: Verify Now,Update your billing information to avoid suspension.,Fraud
+443,Project Deadline Update,Let’s catch up for lunch at 1 PM this Friday.,Legit
+444,Password Expiry Notice,Unusual login attempt detected. Was this you?,Fraud
+445,Client Feedback Summary,Please find the attached invoice for your review.,Legit
+446,Urgent: Verify Now,Click here to claim your prize: http://scam.com,Fraud
+447,Congratulations! You won,Update your billing information to avoid suspension.,Fraud
+448,Team Meeting Tomorrow,Kindly review the weekly report before submission.,Legit
+449,Important Payment Notice,Claim your reward now: http://fakeoffer.com,Fraud
+450,Project Deadline Update,Let’s catch up for lunch at 1 PM this Friday.,Legit
+451,Monthly Invoice Attached,Training session will start at 3 PM in the main hall.,Legit
+452,Security Alert,Update your billing information to avoid suspension.,Fraud
+453,Password Expiry Notice,Unusual login attempt detected. Was this you?,Fraud
+454,Congratulations! You won,Update your billing information to avoid suspension.,Fraud
+455,Urgent: Verify Now,Update your billing information to avoid suspension.,Fraud
+456,Training Session Invite,Training session will start at 3 PM in the main hall.,Legit
+457,Password Expiry Notice,Click here to claim your prize: http://scam.com,Fraud
+458,Team Meeting Tomorrow,Project deadline has been moved to next week.,Legit
+459,Unlock Your Account,Download the attachment to unlock your account.,Fraud
+460,Important Payment Notice,Claim your reward now: http://fakeoffer.com,Fraud
+461,Weekly Report Reminder,Training session will start at 3 PM in the main hall.,Legit
+462,Holiday Announcement,Please find the attached invoice for your review.,Legit
+463,Urgent: Verify Now,Click here to claim your prize: http://scam.com,Fraud
+464,Monthly Invoice Attached,You are invited to the performance review session.,Legit
+465,Weekly Report Reminder,Reminder: Team meeting scheduled for 10 AM tomorrow.,Legit
+466,Lunch Plan?,Kindly review the weekly report before submission.,Legit
+467,Client Feedback Summary,Reminder: Team meeting scheduled for 10 AM tomorrow.,Legit
+468,Project Deadline Update,Kindly review the weekly report before submission.,Legit
+469,Monthly Invoice Attached,Please find the attached invoice for your review.,Legit
+470,Performance Review Schedule,Kindly review the weekly report before submission.,Legit
+471,Security Alert,Update your billing information to avoid suspension.,Fraud
+472,Important Payment Notice,Your account has been compromised. Verify now.,Fraud
+473,Team Meeting Tomorrow,Training session will start at 3 PM in the main hall.,Legit
+474,Weekly Report Reminder,You are invited to the performance review session.,Legit
+475,Update Your Account,Download the attachment to unlock your account.,Fraud
+476,Win a Free iPhone,Unusual login attempt detected. Was this you?,Fraud
+477,Unlock Your Account,Reset your password immediately via this link.,Fraud
+478,Congratulations! You won,Download the attachment to unlock your account.,Fraud
+479,Claim Your Reward,Download the attachment to unlock your account.,Fraud
+480,Claim Your Reward,Unusual login attempt detected. Was this you?,Fraud
+481,Win a Free iPhone,Your account has been compromised. Verify now.,Fraud
+482,Monthly Invoice Attached,Let’s catch up for lunch at 1 PM this Friday.,Legit
+483,Training Session Invite,Reminder: Team meeting scheduled for 10 AM tomorrow.,Legit
+484,Client Feedback Summary,Kindly review the weekly report before submission.,Legit
+485,Security Alert,Claim your reward now: http://fakeoffer.com,Fraud
+486,Update Your Account,Update your billing information to avoid suspension.,Fraud
+487,Claim Your Reward,Update your billing information to avoid suspension.,Fraud
+488,Client Feedback Summary,Project deadline has been moved to next week.,Legit
+489,Password Expiry Notice,Reset your password immediately via this link.,Fraud
+490,Unlock Your Account,Reset your password immediately via this link.,Fraud
+491,Update Your Account,Download the attachment to unlock your account.,Fraud
+492,Important Payment Notice,Reset your password immediately via this link.,Fraud
+493,Security Alert,Unusual login attempt detected. Was this you?,Fraud
+494,Password Expiry Notice,Update your billing information to avoid suspension.,Fraud
+495,Lunch Plan?,Reminder: Team meeting scheduled for 10 AM tomorrow.,Legit
+496,Project Deadline Update,Let’s catch up for lunch at 1 PM this Friday.,Legit
+497,Monthly Invoice Attached,Let’s catch up for lunch at 1 PM this Friday.,Legit
+498,Password Expiry Notice,Claim your reward now: http://fakeoffer.com,Fraud
+499,Weekly Report Reminder,Training session will start at 3 PM in the main hall.,Legit
+500,Important Payment Notice,Unusual login attempt detected. Was this you?,Fraud
